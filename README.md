@@ -25,7 +25,7 @@ names in the three systems surveys use (MaarjAM VT, UNITE SH, LSU species clade)
 assignment, and how far that assignment can be trusted.
 
 It grows out of O'Brien, Marín & Tedersoo, *Detecting unknown arbuscular mycorrhizal fungi from
-linked long-read rRNA gene sequences* (preprint). The paper's code and data are in
+linked long-read rRNA gene sequences* (in preparation). The paper's code and data are in
 [amf-novelty-benchmark](https://github.com/ayobi/amf-novelty-benchmark), release 0.3.2,
 doi:10.5281/zenodo.23861828.
 
